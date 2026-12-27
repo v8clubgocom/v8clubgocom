@@ -1,16 +1,14 @@
-## Hi there 👋
+### Chào mừng đến với V8CLUB
 
-<!--
-**v8clubgocom/v8clubgocom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**V8CLUB** là không gian thông tin về công nghệ và giải trí số tại Việt Nam, tập trung phát triển các trải nghiệm tương tác trực tuyến hiện đại, tối ưu giao diện người dùng và cập nhật nội dung hữu ích cho cộng đồng.
 
-Here are some ideas to get you started:
+* **Định hướng:** Công nghệ nền tảng, giải trí tương tác và tối ưu trải nghiệm đa thiết bị.
+* **Tiêu chí:** Minh bạch, ổn định và cập nhật liên tục.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Thông tin liên hệ**
+
+* **Thương hiệu:** V8CLUB
+* **Địa chỉ:** 25 Duong Van Linh, Moc Hoan, An Khanh, Ha Noi, Viet Nam
+* **Phone:** 0762097455
+* **Email:** v8clubgo@gmail.com
+* **Website:** [v8clubgo.com](https://v8clubgo.com/)
